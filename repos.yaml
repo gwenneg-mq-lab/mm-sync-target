@@ -91,4 +91,6 @@ github:
           signing_key:
             secret: FULLSEND_TRACE_SIGNING_KEY
           verification_keys:
-            active: LF3Or8lIyJxg/t5wUKE/OsyWuPgTdV0Tj/tJ4aXKgQ0=
+            active: L+5vIE4jJ/Sj86NBoaKbsSDII/olqQjy6gcQ+hXcOYE=
+            retained:
+              - LF3Or8lIyJxg/t5wUKE/OsyWuPgTdV0Tj/tJ4aXKgQ0=
