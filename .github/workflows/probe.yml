@@ -1,0 +1,17 @@
+# Reports whether a repository secret reaches a pull_request run. Never prints the value.
+name: probe
+on:
+  pull_request:
+permissions: {}
+jobs:
+  probe:
+    runs-on: ubuntu-24.04
+    steps:
+      - name: Report
+        env:
+          PROBE: ${{ secrets.PROBE_SECRET }}
+          HEAD_REPO: ${{ github.event.pull_request.head.repo.full_name }}
+          ACTOR: ${{ github.actor }}
+        run: |
+          echo "head repo: $HEAD_REPO, actor: $ACTOR"
+          if [ -n "$PROBE" ]; then echo "PROBE_SECRET: present"; else echo "PROBE_SECRET: absent"; fi
