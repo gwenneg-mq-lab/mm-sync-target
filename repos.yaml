@@ -86,3 +86,9 @@ github:
             allowed_targets:
               repos:
                 - gwenneg-mq-lab/mm-sync-target
+        trace_context:
+          installation_id: 36481d999d9730a77c47b6725d2806af
+          signing_key:
+            secret: FULLSEND_TRACE_SIGNING_KEY
+          verification_keys:
+            active: LF3Or8lIyJxg/t5wUKE/OsyWuPgTdV0Tj/tJ4aXKgQ0=
