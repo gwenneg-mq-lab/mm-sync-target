@@ -73,7 +73,7 @@ defaults:
             runner:
               GITHUB_SIGNED_COMMITS: "true"
     inference:
-      project: sandbox-project-4
+      project: changed-in-the-repo
       region: global
       wif_provider: projects/123456789/locations/global/workloadIdentityPools/sandbox/providers/sandbox
 github:
